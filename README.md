@@ -1,6 +1,6 @@
 # 📂 AI-DX Portfolio
 
-안녕하세요! **김준하**의 데이터 분석 및 AI 프로젝트 포트폴리오 저장소입니다.  
+데이터 분석 및 AI 프로젝트 포트폴리오 저장소입니다.  
 주로 Python의 데이터 분석 라이브러리(Pandas, Matplotlib, Seaborn)를 활용한 EDA(탐색적 데이터 분석) 프로젝트를 모아두었습니다.
 
 ## 🛠 Tech Stack
